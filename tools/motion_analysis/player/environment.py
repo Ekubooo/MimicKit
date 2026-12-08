@@ -171,7 +171,9 @@ def _environment_types():
             return self._display_motion_ids
 
         def _build_character(self, env_id, env_config, color=None):
-            return super()._build_character(env_id, env_config, color=np.array(ACTOR_COLORS[env_id]))
+            # CharEnv passes None when the character should keep its mesh materials.
+            tint = None if color is None else np.array(ACTOR_COLORS[env_id])
+            return super()._build_character(env_id, env_config, color=tint)
 
         def _build_camera(self, env_config):
             layout = build_layout("comparison", float(self.session.source.frames[0, 2]), self._spacing)
