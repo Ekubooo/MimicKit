@@ -15,5 +15,7 @@ tools/motion_analysis/PCA_Result/
 !/report/*/
 !/report/*/analysis.md
 !/report/*/reproduce.md
+!/report/*/literature_review.md
 !/report/*/analysis.zh-CN.md
 !/report/*/reproduce.zh-CN.md
+!/report/*/literature_review.zh-CN.md
