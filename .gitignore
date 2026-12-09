@@ -12,6 +12,7 @@ tools/motion_analysis/PCA_Result/
 # English source reports and Chinese translations; generated assets stay local.
 /report/**
 !/report/AGENTS.md
+!/report/pre_content_plan.md
 !/report/*/
 !/report/*/analysis.md
 !/report/*/reproduce.md
